@@ -1,0 +1,33 @@
+<html>
+    <body>
+        <script>
+        // ✅ Step 1: Create a simple object
+         let person = {
+          name: "Alex",
+         age: 26,
+         hobby: "Painting"
+      };
+
+        // Display values using object keys
+         console.log(person.name);  
+     // shows "Alex"
+     console.log(person.age);    // shows 26
+     console.log(person.hobby);  // shows "Painting"
+
+     // ✅ Step 2: Create an array
+     let people = ["Alex", "Maria", "John"];
+
+     // Display values using array index
+     console.log(people[0]); // shows "Alex"
+     console.log(people[1]); // shows "Maria"
+     console.log(people[2]); // shows "John"
+     // ✅ Step 3: Use join() to display the whole array
+     console.log(people.join(", ")); // shows "Alex, Maria, John"
+     // ✅ Step 4: Use pop() to remove the last element
+     let removed = people.pop(); 
+     console.log("Removed:", removed); // shows "John"
+     // Display updated array after pop
+     console.log(people.join(", ")); // shows "Alex, Maria"
+       </script>
+    </body>
+</html>
